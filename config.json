@@ -1,0 +1,19 @@
+{
+  "title": "Техническая документация Adspirin",
+  "base_path":".",
+  "font_family": "Arial",
+  "font_size": 12,
+  "fonts": {
+    "regular": "fonts/DejaVuSans.ttf",
+    "bold": "fonts/DejaVuSans-Bold.ttf",
+    "italic": "fonts/DejaVuSans-Oblique.ttf"
+  },
+  "files": [
+    {
+      "path": "Adspirin_techdoc_final.md",
+      "page_break": false,
+      "_comment": "Основной файл технической документации"
+    }
+  ],
+  "_comment_how_to_add": "=== КАК ДОБАВИТЬ НОВЫЕ ФАЙЛЫ === Скопируйте блок выше и измените path на имя вашего файла. Например: {'path': 'new-chapter.md', 'page_break': true}"
+}
