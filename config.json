@@ -1,19 +1,134 @@
 {
+  "_comment_instruction": "=== КОНФИГУРАЦИЯ ДОКУМЕНТАЦИИ ===",
+  "_comment_usage": "Этот файл автоматически обновляется скриптами. Можно редактировать вручную для тонкой настройки.",
   "title": "Техническая документация Adspirin",
-  "base_path":".",
-  "font_family": "Arial",
-  "font_size": 12,
-  "fonts": {
-    "regular": "fonts/DejaVuSans.ttf",
-    "bold": "fonts/DejaVuSans-Bold.ttf",
-    "italic": "fonts/DejaVuSans-Oblique.ttf"
+  "_comment_output": "========== НАСТРОЙКИ ВЫВОДА ==========",
+  "output_prefix": "Adspirin_techdoc",
+  "base_path": "docs",
+  "_comment_output_note": "Префикс для имени файла. Итоговое имя: Adspirin_techdoc_ДД.ММ.ГГГГ_ЧЧ.ММ.СС.docx",
+  "_comment_text_settings": "========== НАСТРОЙКИ ОБЫЧНОГО ТЕКСТА ==========",
+  "text": {
+    "_comment": "Параметры форматирования обычного текста",
+    "font_family": "Arial",
+    "font_size": 11,
+    "alignment": "justify",
+    "_alignment_options": "justify (по ширине), left (по левому краю), right (по правому краю), center (по центру)",
+    "paragraph_spacing_after": 6,
+    "line_spacing": 1.15,
+    "_line_spacing_note": "1.0 = одинарный, 1.15 = полуторный, 2.0 = двойной"
   },
-  "files": [
-    {
-      "path": "Adspirin_techdoc_final.md",
-      "page_break": false,
-      "_comment": "Основной файл технической документации"
+  "_comment_heading_settings": "========== НАСТРОЙКИ ЗАГОЛОВКОВ ==========",
+  "headings": {
+    "_comment": "Общие настройки для всех заголовков",
+    "font_family": "Arial",
+    "bold": true,
+    "color": "#333333",
+    "h1": {
+      "_comment": "Заголовок уровня 1 (# Заголовок)",
+      "font_size": 18,
+      "alignment": "left",
+      "space_before": 18,
+      "space_after": 12
+    },
+    "h2": {
+      "_comment": "Заголовок уровня 2 (## Подзаголовок)",
+      "font_size": 16,
+      "alignment": "left",
+      "space_before": 14,
+      "space_after": 10
+    },
+    "h3": {
+      "_comment": "Заголовок уровня 3 (### Под-подзаголовок)",
+      "font_size": 14,
+      "alignment": "left",
+      "space_before": 12,
+      "space_after": 8
+    },
+    "h4": {
+      "_comment": "Заголовок уровня 4 (#### Мелкий заголовок)",
+      "font_size": 12,
+      "alignment": "left",
+      "space_before": 10,
+      "space_after": 6
     }
-  ],
-  "_comment_how_to_add": "=== КАК ДОБАВИТЬ НОВЫЕ ФАЙЛЫ === Скопируйте блок выше и измените path на имя вашего файла. Например: {'path': 'new-chapter.md', 'page_break': true}"
+  },
+  "_comment_table_settings": "========== НАСТРОЙКИ ТАБЛИЦ ==========",
+  "tables": {
+    "_comment": "Параметры форматирования таблиц (отдельно от обычного текста)",
+    "font_family": "Arial",
+    "font_size": 10,
+    "style": "Light Grid Accent 1",
+    "header_bold": true,
+    "header_alignment": "center",
+    "cell_alignment": "left",
+    "_available_styles": "Light Grid Accent 1, Medium Shading 1 Accent 1, Light List Accent 1",
+    "_alignment_options": "left, center, right, justify"
+  },
+  "_comment_code_settings": "========== НАСТРОЙКИ БЛОКОВ КОДА ==========",
+  "code": {
+    "_comment": "Параметры форматирования блоков кода",
+    "font_family": "Courier New",
+    "font_size": 10,
+    "alignment": "left",
+    "left_indent_inches": 0.5,
+    "right_indent_inches": 0.5,
+    "background_color": "#f5f5f5"
+  },
+  "_comment_list_settings": "========== НАСТРОЙКИ СПИСКОВ ==========",
+  "lists": {
+    "_comment": "Параметры форматирования маркированных и нумерованных списков",
+    "spacing_after": 3,
+    "font_family": "Arial",
+    "font_size": 11,
+    "alignment": "left"
+  },
+  "_comment_files": "========== СПИСОК ФАЙЛОВ (ОБНОВЛЯЕТСЯ АВТОМАТИЧЕСКИ) ==========",
+  "files": [
+    "01_vvedenie.md",
+    "02_nachalo_raboty.md",
+    "03_dostup_i_autentifikatsiya.md",
+    "04_arhitektura.md",
+    "05_konfiguratsiya.md",
+    "06_ispolzovanie.md",
+    "07_vkladka_AI-Assisted.md",
+    "08_vkladka_Manually.md",
+    "09_Profile.md",
+    "10_Balance_History.md",
+    "11_Referrals.md",
+    "12_FAQ.md",
+    "13_razdel_administrirovanie_Telegram_mini_app.md",
+    "14_All_Campaigns.md",
+    "15_Web_Clients.md",
+    "16_Web_Referrals.md",
+    "17_Web_Notifications.md",
+    "18_Telegram_Clients.md",
+    "19_Telegram_Tasks.md",
+    "20_Telegram_Simple_Tasks.md",
+    "21_Telegram_Referrals.md",
+    "22_Telegram_Dispatch.md",
+    "23_Telegram_Withdrawals.md",
+    "24_Transactions.md",
+    "25_Support.md",
+    "26_Pushes.md",
+    "27_Levels.md",
+    "28_Simple_Tasks.md",
+    "29_Statistics_Charts.md",
+    "30_Statistics_Campaigns_and_Users.md",
+    "31_FAQs.md",
+    "32_Invite_Companies.md",
+    "33_Telegram_mini_app.md",
+    "34_dokumentatsiya_API.md",
+    "35_bezopasnost.md",
+    "36_ustranenie_nepoladok.md",
+    "37_tehnicheskoe_obsluzhivanie_i_obnovleniya.md",
+    "38_podderzhka_polzovateley_i_obuchenie.md",
+    "39_prilozhenie_1_detalizatsiya_opisaniya_API.md",
+    "40_ADSPIRIN_API_vypolnenie_zadach.md",
+    "41_ADSPIRIN_API_nachislenie_nagrady.md",
+    "42_ADSPIRIN_API_referalnaya_sistema.md",
+    "43_primechaniya.md",
+    "44_autentifikatsiya.md",
+    "45_osobennosti_raboty.md",
+    "46_limity_i_kvoty.md"
+  ]
 }
